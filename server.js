@@ -39,6 +39,8 @@ function handleTimestamp(req, res) {
 app.get('/api', handleTimestamp);
 app.get('/api/:date', handleTimestamp);
 
-const listener = app.listen(8000, () => {
+const PORT = process.env.PORT || 8000;
+
+const listener = app.listen(PORT, () => {
   console.log('Your app is listening on port ' + listener.address().port);
 });
